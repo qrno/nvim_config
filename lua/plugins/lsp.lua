@@ -215,12 +215,12 @@ return {
           },
         },
         gopls = {},
-        pyright = {},
+        -- pyright = {},
         rust_analyzer = {},
-        zls = {},
+        -- zls = {},
         ruff = {},
 
-        bashls = {},
+        -- bashls = {},
 
         lua_ls = {
           settings = {

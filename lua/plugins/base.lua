@@ -1,9 +1,9 @@
 return {
   { -- My own plugin for insert my template
-    dir = '~/dev/wafte',
+    dir = '~/.config/nvim/wafte',
     config = function()
       require('wafte').setup {
-        path = '~/math/projects/templatemengo/code'
+        path = '~/Math/templatemengo/code'
       }
       vim.keymap.set('n', '<leader>l', ':WafteTemplate<CR>', {})
     end,
